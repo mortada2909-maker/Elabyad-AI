@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elabyad-ai"
+version = "0.1.0"
+description = "Open-source natural-sound Foley pipeline combining scene analysis, Openverse CC audio fetching, Earshot acoustic auditing, and FFmpeg timeline mixing."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+elabyad-ai = "elabyad_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
